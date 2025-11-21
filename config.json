@@ -1,7 +1,10 @@
 {
-  "first_app": "",
-  "change_calculator": "",
-  "mortgage_calculator": "",
-  "top_spots": "",
-  "vstda": ""
+  "astroweight-calculator": "https://astroweight-calculator-main-79fce8baea84.herokuapp.com/",
+  "change_calculator": "https://change-calculator-peter-7aa0f1372d0e.herokuapp.com/",
+  "express-server": "https://express-server-peter-3d03fe8d0ee0.herokuapp.com/",
+  "hello-http-server": "https://hello-http-server-peter-58611236332a.herokuapp.com/.git",
+  "log-all-things": "https://log-all-the-things-peter-9eb268937d4d.herokuapp.com/",
+  "movie-finder-data": "https://movie-finder-data-peter-fe82c5b28830.herokuapp.com/",
+  "top_spots": "https://san-diego-top-spots-peter-a76a334f42c8.herokuapp.com/",
+  "vstda": "https://vstda-api-peter-c9467953c262.herokuapp.com/"
 }
